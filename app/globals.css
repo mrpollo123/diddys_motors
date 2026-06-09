@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.electric-glow {
+  text-shadow: 0 0 25px #00f0ff, 0 0 50px #00f0ff;
+}
+
+.lightning {
+  animation: lightning 1.5s infinite alternate ease-in-out;
+}
+
+@keyframes lightning {
+  0% { opacity: 0.85; filter: brightness(1); }
+  100% { opacity: 1; filter: brightness(1.4); }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+}
