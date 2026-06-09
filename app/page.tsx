@@ -545,18 +545,26 @@ export default function DiddysMotors() {
       </section>
 
       {/* ─── FOOTER ─── */}
-      <footer style={{ borderTop: "1px solid rgba(255,255,255,0.04)", padding: "32px 28px" }}>
-        <div style={{ maxWidth: 1280, margin: "0 auto", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 16 }}>
-          <Image src="/didi.png" alt="Diddys Motors" width={90} height={32} style={{ height: 30, width: "auto", opacity: 0.4, objectFit: "contain" }} />
-          <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: "rgba(255,255,255,0.2)", letterSpacing: "0.12em", textTransform: "uppercase" }}>
-            © 2026 · Especialistas en Movilidad Eléctrica · La Paz, Bolivia
-          </div>
-          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <div style={{ width: 6, height: 6, borderRadius: "50%", background: "#00ff94", animation: "pulse-ring 2s ease-out infinite" }} />
-            <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: "rgba(255,255,255,0.3)" }}>En línea</span>
-          </div>
-        </div>
-      </footer>
+{/* ─── FOOTER ─── */}
+<footer style={{ borderTop: "1px solid rgba(255,255,255,0.04)", padding: "32px 28px" }}>
+  <div style={{ maxWidth: 1280, margin: "0 auto", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 16 }}>
+    <Image src="/didi.png" alt="Diddys Motors" width={90} height={32} style={{ height: 30, width: "auto", opacity: 0.4, objectFit: "contain" }} />
+    <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: "rgba(255,255,255,0.2)", letterSpacing: "0.12em", textTransform: "uppercase" }}>
+      © 2026 · Especialistas en Movilidad Eléctrica · La Paz, Bolivia
+    </div>
+    <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+      <div style={{ width: 6, height: 6, borderRadius: "50%", background: "#00ff94", animation: "pulse-ring 2s ease-out infinite" }} />
+      <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 11, color: "rgba(255,255,255,0.3)" }}>En línea</span>
+    </div>
+  </div>
+
+  <div style={{ borderTop: "1px solid rgba(255,255,255,0.03)", marginTop: 24, paddingTop: 20, display: "flex", alignItems: "center", justifyContent: "center", gap: 12 }}>
+    <Image src="/mario.png" alt="Claude" width={28} height={28} style={{ width: 28, height: 28, objectFit: "contain", opacity: 0.6, borderRadius: 6 }} />
+    <span style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 12, color: "rgba(255,255,255,0.25)", letterSpacing: "0.08em" }}>
+      Desarrollado por <span style={{ color: "rgba(255,255,255,0.45)" }}>Mario David Paucara Cartagena</span> · Tecnico Superior en Sistemas Informaticos
+    </span>
+  </div>
+</footer>
     </div>
   );
 }
